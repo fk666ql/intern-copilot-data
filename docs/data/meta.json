@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T07:58:35.852Z",
-  "total": 377,
+  "generatedAt": "2026-12-15T14:00:06.373Z",
+  "total": 370,
   "sources": [
     {
       "name": "NCSS 国家大学生就业服务平台",
@@ -9,7 +9,7 @@
     },
     {
       "name": "Greenhouse 企业直发",
-      "count": 293,
+      "count": 282,
       "ok": true
     }
   ]
